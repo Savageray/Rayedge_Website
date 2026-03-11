@@ -1,0 +1,594 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | RayEdge Kenya - Get Your Free Quote</title>
+    <meta name="description" content="Contact RayEdge Kenya for professional digital services. Get a free quote for web design, branding, CV writing, and company profiles. Response within 24 hours.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="icon" type="image/png" href="https://res.cloudinary.com/dgj0jpgsc/image/upload/v1773139381/LOGO_lrkm6c.png">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+   
+<nav class="navbar" id="navbar">
+    <div class="container">
+        
+        <a href="index.html" class="logo">
+            <img src="LOGO.png" alt="RayEdge Kenya" class="logo-img">
+            <div class="logo-text">
+                <span class="logo-brand">RAYEDGE</span>
+                <span class="logo-country">KENYA</span>
+            </div>
+        </a>
+        
+        
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        
+        
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html" >Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html"class="active">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+  
+    <section class="page-header">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>Let's discuss your next project</p>
+        </div>
+    </section>
+
+   
+    <section style="padding: 2rem 0; background: var(--bg-light); border-bottom: 1px solid var(--border-color);">
+        <div class="container">
+            <div style="display: flex; justify-content: center; gap: 3rem; flex-wrap: wrap;">
+                <div style="display: flex; align-items: center; gap: 1rem;">
+                    <div style="width: 50px; height: 50px; background: var(--primary-blue); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5rem;">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <div>
+                        <div style="font-size: 0.9rem; color: var(--text-light);">Call Us</div>
+                        <a href="tel:0712733412" style="font-weight: 700; color: var(--primary-blue); text-decoration: none;">0712-733-412</a>
+                    </div>
+                </div>
+                <div style="display: flex; align-items: center; gap: 1rem;">
+                    <div style="width: 50px; height: 50px; background: var(--accent-orange); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5rem;">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div>
+                        <div style="font-size: 0.9rem; color: var(--text-light);">Email Us</div>
+                        <a href="mailto:rayedgekenya@gmail.com" style="font-weight: 700; color: var(--primary-blue); text-decoration: none;">rayedgekenya@gmail.com</a>
+                    </div>
+                </div>
+                <div style="display: flex; align-items: center; gap: 1rem;">
+                    <div style="width: 50px; height: 50px; background: #25D366; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5rem;">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <div>
+                        <div style="font-size: 0.9rem; color: var(--text-light);">WhatsApp</div>
+                        <a href="https://wa.me/254712733412" style="font-weight: 700; color: var(--primary-blue); text-decoration: none;">Chat Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                
+               
+                <div class="contact-form-wrapper">
+                    <h2>Send Us a Message</h2>
+                    <p style="margin-bottom: 2rem;">Fill out the form below and we'll get back to you within <strong>24 hours</strong>.</p>
+                    
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name"><i class="fas fa-user" style="color: var(--accent-orange); margin-right: 0.5rem;"></i>Full Name *</label>
+                            <input type="text" id="name" name="name" required placeholder="John Mwangi" class="form-input">
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email"><i class="fas fa-envelope" style="color: var(--accent-orange); margin-right: 0.5rem;"></i>Email Address *</label>
+                                <input type="email" id="email" name="email" required placeholder="john@company.co.ke" class="form-input">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone"><i class="fas fa-phone" style="color: var(--accent-orange); margin-right: 0.5rem;"></i>Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="0712-733-412" class="form-input">
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="service"><i class="fas fa-briefcase" style="color: var(--accent-orange); margin-right: 0.5rem;"></i>Service Interested In *</label>
+                                <select id="service" name="service" required class="form-input">
+                                    <option value="">-- Select a service --</option>
+                                    <option value="Website Development">Website Development</option>
+                                    <option value="Logo & Branding">Logo & Branding</option>
+                                    <option value="Professional CV Design">Professional CV Design</option>
+                                    <option value="Company Profile">Company Profile</option>
+                                    <option value="Social Media Management">Social Media Management</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="budget"><i class="fas fa-tag" style="color: var(--accent-orange); margin-right: 0.5rem;"></i>Budget Range (KES)</label>
+                                <select id="budget" name="budget" class="form-input">
+                                    <option value="">-- Select budget range --</option>
+                                    <option value="Under 5,000">Under 5,000</option>
+                                    <option value="5,000 - 10,000">5,000 - 10,000</option>
+                                    <option value="10,000 - 20,000">10,000 - 20,000</option>
+                                    <option value="20,000 - 50,000">20,000 - 50,000</option>
+                                    <option value="Above 50,000">Above 50,000</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message"><i class="fas fa-comment" style="color: var(--accent-orange); margin-right: 0.5rem;"></i>Project Details *</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Tell us about your project, goals, timeline, and any specific requirements..." class="form-input"></textarea>
+                        </div>
+                        
+                        <div style="margin-bottom: 1.5rem; font-size: 0.9rem; color: var(--text-light);">
+                            <i class="fas fa-lock" style="color: var(--accent-orange);"></i> Your information is secure and will never be shared.
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-large btn-full" id="submitBtn">
+                            <span class="btn-text"><i class="fas fa-paper-plane"></i> Send Message</span>
+                            <span class="btn-loader" style="display: none;"><i class="fas fa-spinner fa-spin"></i> Sending...</span>
+                        </button>
+                    </form>
+
+                    <!-- Success Message -->
+                    <div id="successMessage" class="success-message" style="display: none;">
+                        <div class="success-icon"><i class="fas fa-check"></i></div>
+                        <h3>Message Sent Successfully!</h3>
+                        <p>Thank you for contacting RayEdge Kenya. We'll get back to you within 24 hours.</p>
+                        <button class="btn btn-secondary" onclick="resetForm()">Send Another Message</button>
+                    </div>
+
+                    <!-- Error Message -->
+                    <div id="errorMessage" class="error-message" style="display: none;">
+                        <div class="error-icon"><i class="fas fa-times"></i></div>
+                        <h3>Oops! Something went wrong.</h3>
+                        <p>Please try again or contact us directly:</p>
+                        <p style="margin: 1rem 0;"><strong>📞 0712-733-412</strong></p>
+                        <button class="btn btn-primary" onclick="resetForm()">Try Again</button>
+                    </div>
+                </div>
+
+                <!-- Contact Info - Enhanced -->
+                <div class="contact-info-wrapper">
+                    <div class="contact-info-box">
+                        <h3><i class="fas fa-address-card" style="color: var(--accent-orange); margin-right: 0.5rem;"></i>Get in Touch</h3>
+                        
+                        <div class="contact-item">
+                            <span class="contact-icon"><i class="fas fa-phone-alt"></i></span>
+                            <div>
+                                <h4>Phone / WhatsApp</h4>
+                                <p><a href="tel:0712733412">0712-733-412</a></p>
+                                <p style="font-size: 0.9rem; color: var(--text-light);">Available 9am-7pm Mon-Sat</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <span class="contact-icon"><i class="fas fa-envelope"></i></span>
+                            <div>
+                                <h4>Email</h4>
+                                <p><a href="mailto:rayedgekenya@gmail.com">rayedgekenya@gmail.com</a></p>
+                                <p style="font-size: 0.9rem; color: var(--text-light);">Response within 24 hours</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <span class="contact-icon"><i class="fab fa-instagram"></i></span>
+                            <div>
+                                <h4>Instagram</h4>
+                                <p><a href="https://instagram.com/rayedgekenya" target="_blank">@rayedgekenya</a></p>
+                                <p style="font-size: 0.9rem; color: var(--text-light);">Follow for updates & portfolio</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <span class="contact-icon"><i class="fas fa-clock"></i></span>
+                            <div>
+                                <h4>Working Hours</h4>
+                                <p>Monday - Saturday: 9:00 AM - 7:00 PM</p>
+                                <p style="font-size: 0.9rem; color: var(--text-light);">Sunday: Closed</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="payment-info">
+                        <h3><i class="fas fa-credit-card" style="color: var(--accent-orange); margin-right: 0.5rem;"></i>Payment Methods</h3>
+                        <div class="payment-methods">
+                            <div class="payment-method">
+                                <span class="payment-icon"><i class="fas fa-mobile-alt"></i></span>
+                                <span><strong>M-PESA</strong> - Send to 0712-733-412</span>
+                            </div>
+                            <div class="payment-method">
+                                <span class="payment-icon"><i class="fas fa-university"></i></span>
+                                <span><strong>Bank Transfer</strong> - Equity / KCB</span>
+                            </div>
+                        </div>
+                        <p style="margin-top: 1rem; font-size: 0.9rem; color: var(--text-light);">
+                            <i class="fas fa-info-circle"></i> 50% deposit to start, 50% on completion
+                        </p>
+                    </div>
+
+                    <!-- Map/Location -->
+                    <div class="map-placeholder">
+                        <div class="map-content">
+                            <i class="fas fa-map-marker-alt" style="font-size: 3rem; color: var(--accent-orange);"></i>
+                            <h4 style="color: var(--primary-blue); margin: 1rem 0 0.5rem;">Nairobi, Kenya</h4>
+                            <p style="color: var(--text-light);">Serving clients nationwide</p>
+                            <p style="margin-top: 1rem; font-size: 0.9rem;">
+                                <i class="fas fa-video"></i> Virtual meetings available
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- Quick Response Guarantee -->
+                    <div style="background: linear-gradient(135deg, #1E3A8A 0%, #2563eb 100%); padding: 1.5rem; border-radius: var(--radius); color: white; text-align: center;">
+                        <i class="fas fa-clock" style="font-size: 2rem; margin-bottom: 0.5rem;"></i>
+                        <h4 style="color: white; margin: 0;">24-Hour Response Guarantee</h4>
+                        <p style="color: white;opacity: 0.9; margin: 0.5rem 0 0;">We reply to all inquiries within 24 hours</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <!-- FAQ Section - WORKING VERSION -->
+<section class="faq-section">
+    <div class="container">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-grid">
+            
+            <!-- FAQ Item 1 -->
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span><i class="fas fa-clock"></i> How quickly can you deliver?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Most projects are completed within <strong>3-5 days</strong>. CVs can be ready in 24 hours, websites in 3-7 days depending on complexity. Rush orders available.</p>
+                </div>
+            </div>
+
+            <!-- FAQ Item 2 -->
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span><i class="fas fa-handshake"></i> What's your payment process?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>We require a <strong>50% deposit</strong> to start your project. The remaining 50% is due upon completion and your approval. We accept M-PESA and bank transfers.</p>
+                </div>
+            </div>
+
+            <!-- FAQ Item 3 -->
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span><i class="fas fa-sync-alt"></i> Do you offer revisions?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Yes! All packages include <strong>2-3 rounds of revisions</strong> to ensure you're completely satisfied. We don't deliver until you're happy with the result.</p>
+                </div>
+            </div>
+
+            <!-- FAQ Item 4 -->
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span><i class="fas fa-users"></i> Can we meet in person?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Absolutely! We can arrange meetings in <strong>Nairobi</strong> or surrounding areas. We also offer video consultations via Zoom, Google Meet, or WhatsApp.</p>
+                </div>
+            </div>
+
+            <!-- FAQ Item 5 -->
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span><i class="fas fa-credit-card"></i> What payment methods do you accept?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>We accept <strong>M-PESA</strong> (preferred), bank transfers, and cash for in-person meetings. 50% deposit secures your booking.</p>
+                </div>
+            </div>
+
+            <!-- FAQ Item 6 -->
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span><i class="fas fa-question-circle"></i> What if I'm not satisfied?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Your satisfaction is our priority. We'll work with you to get it right. If we can't meet expectations, we offer a partial refund policy.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-box">
+                <h2>Prefer to Talk?</h2>
+                <p>Call or WhatsApp us for an immediate response</p>
+                <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                    <a href="tel:0712733412" class="btn btn-primary btn-large">
+                        <i class="fas fa-phone-alt"></i> Call Now
+                    </a>
+                    <a href="https://wa.me/254712733412" class="btn btn-secondary btn-large">
+                        <i class="fab fa-whatsapp"></i> WhatsApp Us
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div>
+                            <h3>RayEdge Kenya</h3>
+                            <p>Digital Solutions with an Edge</p>
+                        </div>
+                    </div>
+                    <p class="footer-tagline">Professional digital agency in Nairobi</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+                        <li><a href="portfolio.html"><i class="fas fa-chevron-right"></i> Portfolio</a></li>
+                        <li><a href="about.html"><i class="fas fa-chevron-right"></i> About</a></li>
+                        <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-phone"></i> 0712-733-412</p>
+                    <p><i class="fas fa-envelope"></i> rayedgekenya@gmail.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Nairobi, Kenya</p>
+                </div>
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="https://instagram.com/rayedgekenya" target="_blank" class="social-btn"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-btn"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-btn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://wa.me/254712733412" class="social-btn"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 RayEdge Kenya. All rights reserved. Digital agency in Nairobi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/254712733412?text=Hi%20RayEdge%20Kenya%2C%20I%20visited%20your%20website%20and%20would%20like%20to%20discuss%20a%20project" 
+       class="whatsapp-float" 
+       target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <style>
+        .whatsapp-float {
+            position: fixed;
+            bottom: 80px;
+            right: 20px;
+            background: #25D366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+            z-index: 100;
+            transition: all 0.3s;
+            animation: whatsapp-pulse 2s infinite;
+            text-decoration: none;
+        }
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.6);
+            color: white;
+        }
+        @keyframes whatsapp-pulse {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+        @media (max-width: 768px) {
+            .whatsapp-float {
+                width: 50px;
+                height: 50px;
+                font-size: 25px;
+                bottom: 70px;
+                right: 15px;
+            }
+        }
+        .form-input {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid var(--border-color);
+            border-radius: var(--radius);
+            font-family: 'Open Sans', sans-serif;
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+        .form-input:focus {
+            outline: none;
+            border-color: var(--accent-orange);
+            box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.1);
+        }
+    </style>
+
+    <script>
+    // ========================================
+    // EMAILJS CONTACT FORM
+    // ========================================
+    
+    // Initialize EmailJS with your public key
+    (function() {
+        emailjs.init("vz9P5DdVKx7i27CNz");
+        console.log('✅ EmailJS ready');
+    })();
+
+    // Handle form submission
+    document.addEventListener('DOMContentLoaded', function() {
+        const contactForm = document.getElementById('contactForm');
+        
+        if (contactForm) {
+            const submitBtn = document.getElementById('submitBtn');
+            const btnText = submitBtn.querySelector('.btn-text');
+            const btnLoader = submitBtn.querySelector('.btn-loader');
+            const successMsg = document.getElementById('successMessage');
+            const errorMsg = document.getElementById('errorMessage');
+            
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Show loading state
+                btnText.style.display = 'none';
+                btnLoader.style.display = 'inline-block';
+                submitBtn.disabled = true;
+                
+                // Hide any previous messages
+                successMsg.style.display = 'none';
+                errorMsg.style.display = 'none';
+                
+                // Get form data
+                const templateParams = {
+                    name: document.getElementById('name').value,
+                    email: document.getElementById('email').value,
+                    phone: document.getElementById('phone').value,
+                    service: document.getElementById('service').value,
+                    budget: document.getElementById('budget').value || 'Not specified',
+                    message: document.getElementById('message').value
+                };
+                
+                console.log('Sending message...', templateParams);
+                
+                // Send email using your service and template
+                emailjs.send('service_xcktzh8', 'template_qjh0qno', templateParams)
+                    .then(function(response) {
+                        console.log('✅ Message sent!', response);
+                        
+                        // Hide form, show success
+                        contactForm.style.display = 'none';
+                        successMsg.style.display = 'block';
+                        contactForm.reset();
+                    })
+                    .catch(function(error) {
+                        console.error('❌ Failed:', error);
+                        
+                        // Show error message
+                        errorMsg.style.display = 'block';
+                        
+                        // Reset button
+                        btnText.style.display = 'inline-block';
+                        btnLoader.style.display = 'none';
+                        submitBtn.disabled = false;
+                    });
+            });
+        }
+    });
+
+    // Reset form function
+    window.resetForm = function() {
+        const contactForm = document.getElementById('contactForm');
+        const successMsg = document.getElementById('successMessage');
+        const errorMsg = document.getElementById('errorMessage');
+        const submitBtn = document.getElementById('submitBtn');
+        
+        if (contactForm && successMsg && errorMsg && submitBtn) {
+            const btnText = submitBtn.querySelector('.btn-text');
+            const btnLoader = submitBtn.querySelector('.btn-loader');
+            
+            contactForm.style.display = 'block';
+            successMsg.style.display = 'none';
+            errorMsg.style.display = 'none';
+            contactForm.reset();
+            
+            btnText.style.display = 'inline-block';
+            btnLoader.style.display = 'none';
+            submitBtn.disabled = false;
+        }
+    };
+
+    // ========================================
+    // FAQ TOGGLE FUNCTIONALITY
+    // ========================================
+    document.addEventListener('DOMContentLoaded', function() {
+        const faqItems = document.querySelectorAll('.faq-item');
+        
+        faqItems.forEach(item => {
+            const question = item.querySelector('.faq-question');
+            
+            if (question) {
+                question.addEventListener('click', function() {
+                    // Check if this item is already active
+                    const isActive = item.classList.contains('active');
+                    
+                    // Close all other FAQs
+                    faqItems.forEach(otherItem => {
+                        if (otherItem !== item && otherItem.classList.contains('active')) {
+                            otherItem.classList.remove('active');
+                        }
+                    });
+                    
+                    // Toggle current item
+                    if (isActive) {
+                        item.classList.remove('active');
+                    } else {
+                        item.classList.add('active');
+                    }
+                });
+            }
+        });
+    });
+</script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

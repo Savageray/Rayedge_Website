@@ -1,0 +1,464 @@
+<!-- index.html - PROFESSIONAL HOME PAGE -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RayEdge Kenya | Digital Solutions with an Edge</title>
+    <meta name="description" content="Professional digital agency in Kenya offering website development, branding, and design services for businesses. Competitive rates, fast turnaround.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="icon" type="image/png" href="https://res.cloudinary.com/dgj0jpgsc/image/upload/v1773139381/LOGO_lrkm6c.png">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- Modern Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <!-- Navigation - Clean Version -->
+<nav class="navbar" id="navbar">
+    <div class="container">
+        <!-- Logo - No white background -->
+        <a href="index.html" class="logo">
+            <img src="LOGO.png" alt="RayEdge Kenya" class="logo-img">
+            <div class="logo-text">
+                <span class="logo-brand">RAYEDGE</span>
+                <span class="logo-country">KENYA</span>
+            </div>
+        </a>
+        
+        <!-- Mobile Toggle -->
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        
+        <!-- Navigation Menu -->
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+    <!-- Hero Section with Live Effects -->
+    <section class="hero">
+        <canvas id="particleCanvas" class="particle-canvas"></canvas>
+        <div class="hero-glow"></div>
+        <div class="grid-overlay"></div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge" data-tilt>
+                    <span class="flag pulse"><i class="fas fa-flag"></i></span>
+                    <span class="badge-text">Proudly Kenyan Agency</span>
+                    <span class="badge-glow"></span>
+                </div>
+                
+                <h1 class="glitch-text" data-text="RayEdge Kenya">
+                    <span class="main-text">RayEdge Kenya</span>
+                    <span class="glitch-layer" aria-hidden="true">RayEdge Kenya</span>
+                    <span class="glitch-layer" aria-hidden="true">RayEdge Kenya</span>
+                </h1>
+                
+                <p class="tagline typewriter">
+                    <span class="type-text"></span><span class="cursor">|</span>
+                </p>
+                
+                <p class="hero-subtitle fade-in-up">Professional digital solutions at competitive rates for Kenyan businesses</p>
+                
+                <div class="hero-cta fade-in-up delay-2">
+                    <a href="contact.html" class="btn btn-primary btn-glow">
+                        <span>Get Free Quote</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="services.html" class="btn btn-secondary btn-outline-glow">
+                        <span>View Services</span>
+                        <i class="fas fa-rocket"></i>
+                    </a>
+                </div>
+
+                <!-- Floating Stats Cards -->
+                <div class="floating-stats">
+                    <div class="float-card" data-speed="0.5">
+                        <i class="fas fa-briefcase"></i>
+                        <span class="counter" data-target="50">0</span>+
+                        <small>Projects Delivered</small>
+                    </div>
+                    <div class="float-card" data-speed="0.8">
+                        <i class="fas fa-clock"></i>
+                        <span class="counter" data-target="3">0</span>-5
+                        <small>Days Delivery</small>
+                    </div>
+                    <div class="float-card" data-speed="0.3">
+                        <i class="fas fa-percent"></i>
+                        <span>Competitive</span>
+                        <small>Rates</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <div class="arrows">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card" data-tilt>
+                    <div class="stat-icon-wrap">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <div class="stat-content">
+                        <span class="stat-number counter" data-target="50">0</span>
+                        <span class="stat-suffix">+</span>
+                        <span class="stat-label">Happy Clients</span>
+                    </div>
+                    <div class="stat-glow"></div>
+                </div>
+                
+                <div class="stat-card" data-tilt>
+                    <div class="stat-icon-wrap">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <div class="stat-content">
+                        <span class="stat-number counter" data-target="3">0</span>
+                        <span class="stat-suffix">-5 Days</span>
+                        <span class="stat-label">Avg. Turnaround</span>
+                    </div>
+                    <div class="stat-glow"></div>
+                </div>
+                
+                <div class="stat-card" data-tilt>
+                    <div class="stat-icon-wrap">
+                        <i class="fas fa-tag"></i>
+                    </div>
+                    <div class="stat-content">
+                        <span class="stat-text">Competitive</span>
+                        <span class="stat-label">Rates</span>
+                    </div>
+                    <div class="stat-glow"></div>
+                </div>
+                
+                <div class="stat-card" data-tilt>
+                    <div class="stat-icon-wrap">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <div class="stat-content">
+                        <span class="stat-number counter" data-target="100">0</span>
+                        <span class="stat-suffix">%</span>
+                        <span class="stat-label">Satisfaction</span>
+                    </div>
+                    <div class="stat-glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- ============================================
+     BIG LOGO SECTION - CLEAN & PROFESSIONAL
+     ============================================ -->
+<section class="big-logo-section">
+    <div class="container">
+        <!-- Simple, clean logo display -->
+        <div class="big-logo-wrapper">
+            <div class="big-logo-container">
+                <img src="LOGO.png" alt="RayEdge Kenya" class="big-logo-image">
+            </div>
+            
+            <!-- Optional minimal text -->
+            <p class="big-logo-tagline">Digital Solutions with an Edge</p>
+        </div>
+    </div>
+</section>
+    <!-- Services Preview with Hover Effects -->
+    <section class="services-preview">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">What We Do</span>
+                <h2 class="reveal-text">Our Services</h2>
+                <p class="reveal-text delay-1">Professional digital solutions tailored for Kenyan businesses</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card" data-tilt>
+                    <div class="service-icon-wrap">
+                        <div class="icon-bg"></div>
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Website Development</h3>
+                        <p>Professional, responsive websites from KES 8,000. Perfect for businesses, startups, and organizations.</p>
+                        <a href="services.html#websites" class="link-arrow">
+                            <span>Learn More</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    <div class="card-shine"></div>
+                </div>
+
+                <div class="service-card" data-tilt>
+                    <div class="service-icon-wrap">
+                        <div class="icon-bg"></div>
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Logo & Branding</h3>
+                        <p>Custom logo design and brand identity from KES 2,000. Establish a professional brand presence.</p>
+                        <a href="services.html#branding" class="link-arrow">
+                            <span>Learn More</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    <div class="card-shine"></div>
+                </div>
+
+                <div class="service-card" data-tilt>
+                    <div class="service-icon-wrap">
+                        <div class="icon-bg"></div>
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Professional CV Design</h3>
+                        <p>ATS-friendly CVs and cover letters from KES 500. Stand out to employers and recruiters.</p>
+                        <a href="services.html#cv" class="link-arrow">
+                            <span>Learn More</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    <div class="card-shine"></div>
+                </div>
+            </div>
+            
+            <div class="service-card-placeholder" style="display: none;"></div>
+            
+            <div class="text-center reveal-text delay-2">
+                <a href="services.html" class="btn btn-outline btn-magnetic">
+                    <span>View All Services</span>
+                    <i class="fas fa-th-list"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section (NEW) -->
+    <section class="why-us-section">
+        <div class="container">
+            <h2 class="reveal-text">Why Kenyan Businesses Choose Us</h2>
+            <div class="why-grid">
+                <div class="why-card" data-tilt>
+                    <div class="why-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Fast Delivery</h3>
+                    <p>Most projects completed in 3-5 days. We respect your timeline and business deadlines.</p>
+                </div>
+                <div class="why-card" data-tilt>
+                    <div class="why-icon">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <h3>Local Support</h3>
+                    <p>Based in Kenya, available on phone, WhatsApp, or in-person meetings when needed.</p>
+                </div>
+                <div class="why-card" data-tilt>
+                    <div class="why-icon">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <h3>Quality Guarantee</h3>
+                    <p>2-3 revision rounds included. We don't deliver until you're completely satisfied.</p>
+                </div>
+                <div class="why-card" data-tilt>
+                    <div class="why-icon">
+                        <i class="fas fa-hand-holding-usd"></i>
+                    </div>
+                    <h3>Competitive Rates</h3>
+                    <p>Agency quality at rates that make sense for growing Kenyan businesses.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive CTA Section -->
+    <section class="cta-section">
+        <div class="cta-particles" id="ctaParticles"></div>
+        <div class="container">
+            <div class="cta-box" data-tilt>
+                <div class="cta-glow"></div>
+                <div class="cta-content">
+                    <h2 class="reveal-text">Ready to Elevate Your Digital Presence?</h2>
+                    <p class="reveal-text delay-1">Join 50+ satisfied clients who trust RayEdge Kenya</p>
+                    <a href="contact.html" class="btn btn-primary btn-large btn-glow btn-magnetic reveal-text delay-2">
+                        <span>Start Your Project</span>
+                        <i class="fas fa-rocket"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Indicators with Animation -->
+    <section class="trust-section">
+        <div class="container">
+            <div class="trust-grid">
+                <div class="trust-item" data-tilt>
+                    <div class="trust-icon-wrap">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <span class="trust-text">0712-733-412</span>
+                    <div class="trust-pulse"></div>
+                </div>
+                <div class="trust-item" data-tilt>
+                    <div class="trust-icon-wrap">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <span class="trust-text">3-5 Day Delivery</span>
+                </div>
+                <div class="trust-item" data-tilt>
+                    <div class="trust-icon-wrap">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <span class="trust-text">Nairobi, Kenya</span>
+                </div>
+                <div class="trust-item" data-tilt>
+                    <div class="trust-icon-wrap">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <span class="trust-text">100% Guarantee</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <i class="fas fa-bolt"></i>
+                        <div>
+                            <h3>RayEdge Kenya</h3>
+                            <p>Digital Solutions with an Edge</p>
+                        </div>
+                    </div>
+                    <p class="footer-tagline">Professional digital agency based in Nairobi</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+                        <li><a href="portfolio.html"><i class="fas fa-chevron-right"></i> Portfolio</a></li>
+                        <li><a href="about.html"><i class="fas fa-chevron-right"></i> About</a></li>
+                        <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-phone"></i> 0712-733-412</p>
+                    <p><i class="fas fa-envelope"></i> rayedgekenya@gmail.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Nairobi, Kenya</p>
+                    <p><i class="fas fa-clock"></i> Mon-Sat: 9am - 7pm</p>
+                </div>
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="https://instagram.com/rayedgekenya" target="_blank" rel="noopener" class="social-btn" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-btn" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-btn" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://wa.me/254712733412" class="social-btn" aria-label="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 RayEdge Kenya. All rights reserved. Digital agency based in Nairobi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/254712733412?text=Hi%20RayEdge%20Kenya%2C%20I'm%20interested%20in%20your%20digital%20services" 
+       class="whatsapp-float" 
+       target="_blank"
+       aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <style>
+        /* WhatsApp Float Button Styles */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 80px;
+            right: 20px;
+            background: #25D366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s;
+            animation: whatsapp-pulse 2s infinite;
+            text-decoration: none;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.6);
+            color: white;
+        }
+
+        @keyframes whatsapp-pulse {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+
+        @media (max-width: 768px) {
+            .whatsapp-float {
+                width: 50px;
+                height: 50px;
+                font-size: 25px;
+                bottom: 70px;
+                right: 15px;
+            }
+        }
+    </style>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
