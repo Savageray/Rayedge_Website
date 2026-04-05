@@ -366,5 +366,56 @@ document.addEventListener('DOMContentLoaded', function() {
             }
         });
     });
+    const scrollContainer = document.getElementById('brandingScroll');
+    const scrollLeftBtn = document.getElementById('scrollLeftBtn');
+    const scrollRightBtn = document.getElementById('scrollRightBtn');
     
+    if (scrollContainer && scrollLeftBtn && scrollRightBtn) {
+        // Scroll left button
+        scrollLeftBtn.addEventListener('click', function() {
+            scrollContainer.scrollBy({
+                left: -280,
+                behavior: 'smooth'
+            });
+        });
+        
+        // Scroll right button
+        scrollRightBtn.addEventListener('click', function() {
+            scrollContainer.scrollBy({
+                left: 280,
+                behavior: 'smooth'
+            });
+        });
+        
+        // Optional: Hide buttons when at edges
+        function checkScrollButtons() {
+            const scrollLeft = scrollContainer.scrollLeft;
+            const maxScroll = scrollContainer.scrollWidth - scrollContainer.clientWidth;
+            
+            if (scrollLeft <= 10) {
+                scrollLeftBtn.style.opacity = '0.5';
+                scrollLeftBtn.style.cursor = 'not-allowed';
+            } else {
+                scrollLeftBtn.style.opacity = '1';
+                scrollLeftBtn.style.cursor = 'pointer';
+            }
+            
+            if (scrollLeft >= maxScroll - 10) {
+                scrollRightBtn.style.opacity = '0.5';
+                scrollRightBtn.style.cursor = 'not-allowed';
+            } else {
+                scrollRightBtn.style.opacity = '1';
+                scrollRightBtn.style.cursor = 'pointer';
+            }
+        }
+        
+        // Initial check
+        checkScrollButtons();
+        
+        // Check on scroll
+        scrollContainer.addEventListener('scroll', checkScrollButtons);
+        
+        // Check on window resize
+        window.addEventListener('resize', checkScrollButtons);
+    }
 }); // End DOMContentLoaded
